@@ -5,14 +5,14 @@
     * comments
 
 ## `users`
-| column name     | data type | details |
-| -------------   | ------------- | ------------- |
-| id              | int  | pk, not null, unique  |
-| userName        | varchar(50) | not null, unique  |
-| email           | varchar(255) | not null, unique |
-| hashed_password | varchar(255) | not null |
-| created_at      | timestamp | not null |
-| updated_at      | timestamp | not null |
+| column name    | data type   | details               |
+| -------------  | ------------| -------------         |
+| id             | int         | pk, not null, unique  |
+| userName       | varchar(50) | not null, unique      |
+| email          | varchar(255)| not null, unique      |
+| hashed_password| varchar(255)| not null              |
+| created_at     | timestamp   | not null.             |
+| updated_at     | timestamp   | not null.             |
 
 ## `questions`
 | column name  | data type | details |
