@@ -1,6 +1,6 @@
-# Welcome to the Quora_Clone wiki!
+# Welcome to the Flickr_Clone wiki!
 
-Mora, a Quora clone, is a social media application that allows users to publicly ask questions and answers and comments on post related to movies.
+Remember, a Flickr clone, is a social media application that allows professional photographer and photography enthusiasts to show off their work while enjoying the work of others.
 
 ## [Feature List](https://github.com/NJSim/Quora_Clone/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
