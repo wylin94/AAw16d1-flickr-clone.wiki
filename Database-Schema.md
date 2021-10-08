@@ -6,6 +6,7 @@
 
 ## `users`
 | column name    | data type   | details               |
+|-               |-            |-                      |
 | id             | int         | pk, not null, unique  |
 | userName       | varchar(50) | not null, unique      |
 | email          | varchar(255)| not null, unique      |
