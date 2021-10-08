@@ -10,14 +10,18 @@
 
 ## 2. Photos
 
-* Logged in users can view photos
+* Logged in users can view photos.
+* Logged in users can post photos.
+* Logged in users can edit and delete their own photos.
 
 ## 3. Albums
 
-* Logged in users can view albums
+* Logged in users can view albums.
+* Logged in users can create albums.
+* Logged in users can edit and delete albums. 
 
 ## 4. Comments
 
 * Logged in users can post comments to a photo.
-* Logged in users can edit and delete their own comments
+* Logged in users can edit and delete their own comments.
 
