@@ -19,7 +19,7 @@
 | ----------- | ----------- | ------------------- 
 | id          | int         | pk, not null, unique  
 | userId      | int         | fk, references users table(id), not null 
-| title       | text.       | not null
+| title       | text        | not null
 | created_at  | timestamp   | not null 
 | updated_at  | timestamp   | not null 
 
