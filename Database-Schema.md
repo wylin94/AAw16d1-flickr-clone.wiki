@@ -33,7 +33,7 @@
 | id          | int          | pk, not null, unique  
 | userId      | int          | fk, references users table(id), not null 
 | albumId     | int          | fk, references albums table(id), not null 
-| imageUrl    | varchar(255) | not null  
+| imageUrl    | text         | not null  
 | content     | text         | not null
 | created_at  | timestamp    | not null 
 | updated_at  | timestamp    | not null 
