@@ -34,7 +34,7 @@
 | userId      | int          | fk, references users table(id), not null 
 | albumId     | int          | fk, references albums table(id), not null 
 | imageUrl    | text         | not null  
-| content     | text         | not null
+| description | text         |
 | created_at  | timestamp    | not null 
 | updated_at  | timestamp    | not null 
 
