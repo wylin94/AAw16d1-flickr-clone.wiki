@@ -15,13 +15,14 @@
 | updated_at      | timestamp    | not null.             
 
 ## `albums`
-| column name | data type   | details             
-| ----------- | ----------- | ------------------- 
-| id          | int         | pk, not null, unique  
-| userId      | int         | fk, references users table(id), not null 
-| title       | text        | not null
-| created_at  | timestamp   | not null 
-| updated_at  | timestamp   | not null 
+| column name   | data type   | details             
+| ------------- | ----------- | ------------------- 
+| id            | int         | pk, not null, unique  
+| userId        | int         | fk, references users table(id), not null 
+| coverImageUrl | text        | not null
+| title         | text        | not null
+| created_at    | timestamp   | not null 
+| updated_at    | timestamp   | not null 
 
 * userId is foreign key, references user table(id), relation is one to many 
   * One album belongs to one user
